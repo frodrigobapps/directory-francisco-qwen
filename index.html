@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Directorio Personal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              primary: {
+                50: '#f0f9ff',
+                100: '#e0f2fe',
+                500: '#0ea5e9',
+                600: '#0284c7',
+                700: '#0369a1',
+                900: '#0c4a6e',
+              },
+              dark: {
+                800: '#1e293b',
+                900: '#0f172a',
+                950: '#020617',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0f172a;
+        color: #f8fafc;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1e293b;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #475569;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #64748b;
+      }
+      .animate-fadeIn {
+        animation: fadeIn 0.5s ease-out forwards;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+</head>
+<body class="bg-dark-900 text-slate-50 min-h-screen font-sans">
+    <div class="container mx-auto px-4 py-8 max-w-6xl">
+        <!-- Header -->
+        <header class="flex justify-between items-center py-6 border-b border-gray-700 mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold font-serif">Mi Directorio Personal</h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#inicio" class="hover:text-primary-500 transition-colors duration-300">Inicio</a></li>
+                    <li><a href="#proyectos" class="hover:text-primary-500 transition-colors duration-300">Proyectos</a></li>
+                    <li><a href="#contacto" class="hover:text-primary-500 transition-colors duration-300">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="inicio" class="mb-20 animate-fadeIn">
+            <div class="text-center py-16">
+                <h2 class="text-4xl md:text-6xl font-bold font-serif mb-6">Bienvenido a mi espacio digital</h2>
+                <p class="text-xl text-slate-300 max-w-2xl mx-auto">Colección de mis proyectos, ideas y recursos personales.</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="proyectos" class="mb-20 animate-fadeIn">
+            <h2 class="text-3xl font-bold font-serif mb-12 text-center">Proyectos Destacados</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-dark-800 rounded-xl p-6 hover:bg-dark-700 transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-xl font-semibold mb-3">Chatbot Inteligente</h3>
+                    <p class="text-slate-400 mb-4">Asistente conversacional basado en inteligencia artificial para atención al cliente.</p>
+                    <a href="https://chatbot-frodrigob.vercel.app/" target="_blank" class="inline-block bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                        Visitar sitio
+                    </a>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-dark-800 rounded-xl p-6 hover:bg-dark-700 transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-xl font-semibold mb-3">Directorio de Sitios</h3>
+                    <p class="text-slate-400 mb-4">Colección organizada de sitios web útiles y recursos en línea.</p>
+                    <a href="https://frodrigob-sitios.vercel.app/" target="_blank" class="inline-block bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                        Visitar sitio
+                    </a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-dark-800 rounded-xl p-6 hover:bg-dark-700 transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-xl font-semibold mb-3">Generador de Imágenes AI</h3>
+                    <p class="text-slate-400 mb-4">Herramienta para crear imágenes a partir de descripciones de texto usando IA.</p>
+                    <a href="https://generador-imagenes-frodrigob.vercel.app/" target="_blank" class="inline-block bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                        Visitar sitio
+                    </a>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-dark-800 rounded-xl p-6 hover:bg-dark-700 transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-xl font-semibold mb-3">Calculadora Financiera</h3>
+                    <p class="text-slate-400 mb-4">Herramienta para cálculos financieros y análisis de inversiones.</p>
+                    <a href="https://calculadora-financiera-frodrigob.vercel.app/" target="_blank" class="inline-block bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                        Visitar sitio
+                    </a>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-dark-800 rounded-xl p-6 hover:bg-dark-700 transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-xl font-semibold mb-3">Portfolio Profesional</h3>
+                    <p class="text-slate-400 mb-4">Presentación de mi experiencia profesional y habilidades técnicas.</p>
+                    <a href="https://portfolio-frodrigob.vercel.app/" target="_blank" class="inline-block bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                        Visitar sitio
+                    </a>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-dark-800 rounded-xl p-6 hover:bg-dark-700 transition-all duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-xl font-semibold mb-3">Blog Personal</h3>
+                    <p class="text-slate-400 mb-4">Artículos sobre tecnología, desarrollo web y experiencias profesionales.</p>
+                    <a href="https://blog-frodrigob.vercel.app/" target="_blank" class="inline-block bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                        Visitar sitio
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Links Section -->
+        <section class="mb-20 animate-fadeIn">
+            <h2 class="text-3xl font-bold font-serif mb-12 text-center">Otros Recursos</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-dark-800 rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-4">Redes Sociales</h3>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="https://linkedin.com/in/frodrigob" target="_blank" class="flex items-center space-x-3 hover:text-primary-500 transition-colors duration-300">
+                                <span class="w-3 h-3 bg-primary-500 rounded-full"></span>
+                                <span>LinkedIn</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/frodrigob" target="_blank" class="flex items-center space-x-3 hover:text-primary-500 transition-colors duration-300">
+                                <span class="w-3 h-3 bg-primary-500 rounded-full"></span>
+                                <span>GitHub</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://twitter.com/frodrigob" target="_blank" class="flex items-center space-x-3 hover:text-primary-500 transition-colors duration-300">
+                                <span class="w-3 h-3 bg-primary-500 rounded-full"></span>
+                                <span>Twitter</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-dark-800 rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-4">Herramientas Útiles</h3>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="https://notion.so/frodrigob" target="_blank" class="flex items-center space-x-3 hover:text-primary-500 transition-colors duration-300">
+                                <span class="w-3 h-3 bg-primary-500 rounded-full"></span>
+                                <span>Notion Workspace</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://drive.google.com/frodrigob" target="_blank" class="flex items-center space-x-3 hover:text-primary-500 transition-colors duration-300">
+                                <span class="w-3 h-3 bg-primary-500 rounded-full"></span>
+                                <span>Google Drive</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://figma.com/frodrigob" target="_blank" class="flex items-center space-x-3 hover:text-primary-500 transition-colors duration-300">
+                                <span class="w-3 h-3 bg-primary-500 rounded-full"></span>
+                                <span>Figma Projects</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="animate-fadeIn">
+            <h2 class="text-3xl font-bold font-serif mb-12 text-center">Contacto</h2>
+            
+            <div class="max-w-2xl mx-auto bg-dark-800 rounded-xl p-8">
+                <p class="text-center text-slate-300 mb-6">¿Tienes alguna pregunta o propuesta? No dudes en contactarme.</p>
+                
+                <div class="text-center">
+                    <a href="mailto:contacto@frodrigob.dev" class="inline-block bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-lg transition-colors duration-300">
+                        Enviar Correo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-20 pt-8 border-t border-gray-700 text-center text-slate-400">
+            <p>&copy; 2025 Mi Directorio Personal. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fadeIn');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
